@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Ultimate Turbo Modal - Pure CSS Test</title>
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+    <link rel="stylesheet" href="/ultimate_turbo_modal/vanilla.css">
+    <%= javascript_include_tag "application", "data-turbo-track": "reload", defer: true %>
+    <style>
+      /* Minimal base styles - NO Tailwind */
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        margin: 0;
+        padding: 2rem;
+        line-height: 1.5;
+      }
+      h1 { font-size: 1.5rem; margin-bottom: 1rem; }
+      h3 { font-size: 1.125rem; margin: 1.5rem 0 0.5rem; }
+      p { margin-bottom: 1rem; }
+      .btn {
+        display: inline-block;
+        padding: 0.75rem 1.5rem;
+        background: #3b82f6;
+        color: white;
+        border: none;
+        border-radius: 0.375rem;
+        cursor: pointer;
+        text-decoration: none;
+        font-size: 1rem;
+      }
+      .btn:hover { background: #2563eb; }
+      input, textarea {
+        display: block;
+        width: 100%;
+        margin: 0.5rem 0 1rem;
+        padding: 0.5rem;
+        border: 1px solid #ccc;
+        border-radius: 0.25rem;
+        font-size: 1rem;
+        box-sizing: border-box;
+      }
+      label { font-weight: 500; }
+      ul { margin: 1rem 0; padding-left: 1.5rem; }
+      li { margin: 0.25rem 0; }
+      a { color: #3b82f6; }
+      a:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <%= turbo_frame_tag "modal" %>
+    <%= yield %>
+  </body>
+</html>

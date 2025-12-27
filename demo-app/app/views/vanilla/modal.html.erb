@@ -1,0 +1,28 @@
+<%= modal title: "Pure CSS Modal Test" do %>
+  <h3>Testing Checklist</h3>
+  <ul>
+    <li>Press <strong>ESC</strong> to close</li>
+    <li>Click outside to close</li>
+    <li>Tab key cycles within modal (focus trap)</li>
+    <li>Focus returns to trigger on close</li>
+    <li>Browser back button closes modal</li>
+  </ul>
+
+  <h3>Form Test (Focus Trap)</h3>
+  <form onsubmit="return false;">
+    <label for="name">Name</label>
+    <input type="text" id="name" placeholder="Test focus trap with Tab key">
+
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="Tab should cycle within modal">
+
+    <button type="button" class="btn">Test Button</button>
+  </form>
+
+  <h3>Long Content (Scroll Lock)</h3>
+  <p>The content below tests that body scroll is locked when modal is open.</p>
+  <% 10.times do |i| %>
+    <p>Paragraph <%= i + 1 %>: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+  <% end %>
+<% end %>

@@ -1,0 +1,10 @@
+<h1>Pure CSS Modal Test</h1>
+<p>This page uses <strong>zero Tailwind CSS</strong>. Only vanilla.css is loaded.</p>
+
+<%= link_to "Open Modal", vanilla_modal_path,
+    data: { turbo_frame: "modal" },
+    class: "btn" %>
+
+<p style="margin-top: 2rem; opacity: 0.6;">
+  <a href="/">Back to Tailwind demo</a>
+</p>

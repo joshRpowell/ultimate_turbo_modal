@@ -16,6 +16,11 @@ ln -sf "$FLAVOR_SOURCE_DIR/tailwind3.rb" "$FLAVOR_DEST_DIR/ultimate_turbo_modal_
 ln -sf "$FLAVOR_SOURCE_DIR/vanilla.rb" "$FLAVOR_DEST_DIR/ultimate_turbo_modal_vanilla.rb"
 ln -sf "$FLAVOR_SOURCE_DIR/custom.rb" "$FLAVOR_DEST_DIR/ultimate_turbo_modal_custom.rb"
 
+# Symlink vanilla.css to public folder for pure CSS demo
+echo "Setting up vanilla.css for pure CSS demo..."
+mkdir -p "$DEMO_APP_DIR/public/ultimate_turbo_modal"
+ln -sf "$DEMO_APP_DIR/../javascript/styles/vanilla.css" "$DEMO_APP_DIR/public/ultimate_turbo_modal/vanilla.css"
+
 (cd "$DEMO_APP_DIR" && bundle install)
 
 (cd "$DEMO_APP_DIR" && bundle install)
